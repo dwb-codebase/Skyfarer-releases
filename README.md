@@ -21,4 +21,5 @@ Skyfarer is a career mode for Microsoft Flight Simulator. Get hired at a real re
 
 Skyfarer is in [Early Access](https://skyfarer.io/early-access.html): features may change and bugs may occur.
 
-[skyfarer.io](https://skyfarer.io)
+
+Come and see where your Skyfarer could take your flight simulation experience. Explore the Skyfarer, its features and start flying free at **[skyfarer.io](https://skyfarer.io)**. No card needed.
